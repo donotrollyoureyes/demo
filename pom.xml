@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>demo</artifactId>
+    <version>5.1.0.4751</version>
+
+    <properties>
+		<!--按需配置-->
+		<sonar.host.url>http://172.17.23.92:9000</sonar.host.url>
+        <sonar.token>sqp_3df504bccad8d2d2ddcbf50af0b8ad377f4ddede</sonar.token>
+        <sonar.projectKey>safe-web</sonar.projectKey>
+        <sonar.projectName>safe-web</sonar.projectName>
+        <sonar.projectVersion>1.0</sonar.projectVersion>
+
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+    </properties>
+
+</project>

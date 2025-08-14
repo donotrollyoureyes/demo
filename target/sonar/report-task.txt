@@ -1,0 +1,6 @@
+projectKey=safe-web
+serverUrl=http://172.17.23.92:9000
+serverVersion=25.5.0.107428
+dashboardUrl=http://172.17.23.92:9000/dashboard?id=safe-web
+ceTaskId=11ebe98c-960b-4387-afbd-efb1100ca9bb
+ceTaskUrl=http://172.17.23.92:9000/api/ce/task?id=11ebe98c-960b-4387-afbd-efb1100ca9bb
